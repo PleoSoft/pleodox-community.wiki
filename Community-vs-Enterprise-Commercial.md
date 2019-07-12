@@ -21,7 +21,6 @@
 |Hot folders| no                          |`yes`                          |
 |REST API| `yes`                           |`yes`                          |
 |Security| no                           |`yes`                          |
-|User Roles| no                   |`Administrator, Cooridnator, Consumer`  |
+|User Roles| no                   |`Administrator, Coordinator, Consumer`  |
 |Oauth2| no                   |`yes`  |
-
 |`Support`| no                          |`yes`                          |
