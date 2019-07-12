@@ -5,6 +5,7 @@
 |ZIP files   | `yes`                           |`yes`                          |
 |Download generated files   | `yes`            |`yes`                          |
 |Hot folders| no                          |`yes`                          |
+|Generate files cleaner| no                          |`yes`                    |
 |PDF Output| `yes`                           |`yes`                          |
 |WORD Output| `yes`                           |`yes`                          |
 |Merge to single PDF| `yes`                           |`yes`                          |
