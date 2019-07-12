@@ -1,4 +1,4 @@
-|                |Community                      |Commercial                   |
+|                |Community                      |Enterprise/Commercial                   |
 |----------------|-------------------------------|-----------------------------|
 |WORD templates| `yes`                         |`yes`                          |
 |Generate files   | `yes`                      |`yes`                         |
