@@ -9,6 +9,7 @@
 |Input data types| `json`                           |`json,xml,csv `                |
 |WORD protection| `yes`                           |`yes`                          |
 |REST API| `yes`                           |`yes`                          |
+|Merge to single PDF| no                           |`yes`                          |
 |Security| no                           |`yes`                          |
 |User Roles| no                   |`Administrator, Cooridnator, Consumer`  |
 |Oauth2| no                   |`yes`  |
